@@ -9,21 +9,34 @@
         margin: 0;
         font-family: Arial, sans-serif;
         line-height: 1.6;
-        color: #172033;
-        background: #f5f7fb;
+        color: white;
+        background: #1f6f4a;
       }
 
       header {
-        padding: 64px 24px;
-        color: white;
-        background: #1f6f4a;
+        position: relative;
+        padding: 96px 24px;
+        color: #ffd166;
+        background:
+          linear-gradient(rgba(10, 28, 21, 0.48), rgba(10, 28, 21, 0.58)),
+          url("assets/hero-champions.jpg") center / cover;
         text-align: center;
+      }
+
+      header > * {
+        position: relative;
+        z-index: 1;
+      }
+
+      header h1,
+      header p {
+        text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
       }
 
       main {
         max-width: 900px;
         margin: 0 auto;
-        padding: 32px 24px;
+        padding: 40px 24px;
       }
 
       section {
